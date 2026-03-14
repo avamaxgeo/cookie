@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Cookie Test Website</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>Cookie Test Website 🍪</h1>
+    <p>This site demonstrates different cookie types.</p>
+
+    <button onclick="openSettings()">Cookie Settings</button>
+
+    <div id="cookieBox">
+
+        <h3>Cookie Preferences</h3>
+
+        <label>
+            <input type="checkbox" checked disabled>
+            Strictly Necessary Cookies
+        </label>
+
+        <label>
+            <input type="checkbox" id="analytics">
+            Analytics Cookies
+        </label>
+
+        <label>
+            <input type="checkbox" id="marketing">
+            Marketing Cookies
+        </label>
+
+        <label>
+            <input type="checkbox" id="preferences">
+            Preference Cookies
+        </label>
+
+        <br><br>
+
+        <button onclick="saveCookies()">Save Preferences</button>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
